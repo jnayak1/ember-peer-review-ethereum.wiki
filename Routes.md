@@ -2,6 +2,6 @@
 | --------------------- | ------------------------------------------------------------------------ |
 | /                     | Splash page with instructions for installing and running ethereum client |
 | /create-contract      | Create PeerReview contract (submit to journal)                           |
-| /view-contract/<addr  | Displays attributes of contract                                          |
+| /view-contract/<addr> | Displays attributes of contract                                          |
 | /list-contracts       | List all PeerReview contracts                                            |
 | /journals             | List of journals offering peer-review services                           |
