@@ -5,3 +5,4 @@
 | /view-contract/addr   | Displays attributes of contract                                          |
 | /list-contracts       | List all PeerReview contracts                                            |
 | /journals             | List of journals offering peer-review services                           |
+| /create-journal       | Add a new journal to registry                                            |
